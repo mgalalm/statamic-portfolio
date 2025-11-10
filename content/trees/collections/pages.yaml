@@ -1,0 +1,8 @@
+tree:
+  -
+    entry: home
+  -
+    entry: 8d4e63ed-f23f-4b44-a373-abe81d3396df
+    children:
+      -
+        entry: 58b3d8c6-eb3d-4747-9d1e-11886a14af87
