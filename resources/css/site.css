@@ -2,3 +2,16 @@
 @plugin "@tailwindcss/typography";
 @source "../views";
 @source "../../content";
+
+.hero {
+    div {
+        h1 {
+            @apply w-full text-center text-4xl sm:text-6xl text-8xl font-light;
+        }
+        h2 {
+            @apply w-full text-center text-8xl text-4xl sm:text-6xl  font-extrabold;
+        }
+    }
+}
+
+
