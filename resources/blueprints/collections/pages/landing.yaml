@@ -22,6 +22,25 @@ tabs:
             field:
               type: text
               display: Subheading
+          -
+            handle: hero
+            field:
+              type: group
+              display: Hero
+              fields:
+                -
+                  handle: show
+                  field:
+                    type: toggle
+                    display: Show
+                -
+                  handle: image
+                  field:
+                    container: assets
+                    type: assets
+                    display: Image
+                    max_files: 1
+                    min_files: 1
   sidebar:
     display: Sidebar
     sections:

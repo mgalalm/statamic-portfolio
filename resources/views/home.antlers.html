@@ -12,113 +12,13 @@
         >
           {{ sub_heading }}
         </h2>
-        <div
-          class="w-full flex justify-center items-center relative pt-[90px] overflow-hidden"
-        >
-          <div
-            class="absolute rounded-full z-0 w-[80vw] h-[80vw] lg:w-[90vw] lg:h-[90vw] max-w-[1100px] max-h-[1100px] top-[86px] aspect-square border border-sb-orange flex justify-center items-center"
-          >
-            <div
-              class="bg-sb-orange w-1/2 lg:w-[70vw] aspect-square rounded-full max-w-[607px] absolute"
-            ></div>
-            <div class="mx-0 my-auto w-full h-full relative">
-              <div
-                class="fm-big-circle h-full w-full relative rounded-t-full flex items-center justify-center"
-              >
-                <div
-                  class="fm-icon-block absolute rounded-full flex items-center justify-center"
-                >
-                  <img
-                    class="mx-0 my-auto w-16 sm:w-full"
-                    src="/images/home-1/h-2.png"
-                    alt="web design icon"
-                  />
-                </div>
-                <div
-                  class="fm-icon-block absolute rounded-full flex items-center justify-center"
-                >
-                  <img
-                    class="mx-0 my-auto w-16 sm:w-full"
-                    src="/images/home-1/h-1.png"
-                    alt="web design icon"
-                  />
-                </div>
-                <div
-                  class="fm-icon-block absolute rounded-full flex items-center justify-center"
-                >
-                  <img
-                    class="mx-0 my-auto w-16 sm:w-full"
-                    src="/images/home-1/h-2.png"
-                    alt="game design icon"
-                  />
-                </div>
-                <div
-                  class="fm-icon-block absolute rounded-full flex items-center justify-center"
-                >
-                  <img
-                    class="mx-0 my-auto w-16 sm:w-full"
-                    src="/images/home-1/h-1.png"
-                    alt="game dev icon"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-          <div
-            class="rounded-full rotate-45 absolute z-0 w-[80vw] h-[80vw] lg:w-[90vw] lg:h-[90vw] max-w-[1100px] max-h-[1100px] top-[86px] aspect-square border border-transparent flex justify-center items-center"
-          >
-            <div class="mx-0 my-auto w-full h-full relative">
-              <div
-                class="fm-big-circle h-full w-full relative rounded-t-full flex items-center justify-center"
-              >
-                <div
-                  class="fm-icon-block absolute rounded-full flex items-center justify-center"
-                >
-                  <img
-                    class="mx-0 my-auto w-16 sm:w-full"
-                    src="/images/home-1/h-3.png"
-                    alt="web design icon"
-                  />
-                </div>
-                <div
-                  class="fm-icon-block absolute rounded-full flex items-center justify-center"
-                >
-                  <img
-                    class="mx-0 my-auto w-16 sm:w-full"
-                    src="/images/home-1/h-5.png"
-                    alt="web design icon"
-                  />
-                </div>
-                <div
-                  class="fm-icon-block absolute rounded-full flex items-center justify-center"
-                >
-                  <img
-                    class="mx-0 my-auto w-16 sm:w-full"
-                    src="/images/home-1/h-3.png"
-                    alt="game design icon"
-                  />
-                </div>
-                <div
-                  class="fm-icon-block absolute rounded-full flex items-center justify-center"
-                >
-                  <img
-                    class="mx-0 my-auto w-16 sm:w-full"
-                    src="/images/home-1/h-5.png"
-                    alt="game dev icon"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-          <img
-            src="/images/home-1/person.png"
-            alt="person"
-            class="relative z-10 w-[200px] sm:w-[300px] lg:w-[472px]"
-          />
-        </div>
+        {{ if hero:show}}
+            {{ partial:hero_banner }}
+        {{ /if }}
       </div>
     </section>
     <!-- Hero end  -->
+
     <!-- Features start -->
     <section class="mt-[60px] lg:mt-[120px] px-4 xl:px-0">
       <div
