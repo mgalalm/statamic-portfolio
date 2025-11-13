@@ -1,0 +1,53 @@
+    <section class="mt-[60px] lg:mt-[120px] px-4 xl:px-0">
+      <div
+        class="container grid grid-cols-4 sm:grid-cols-8 lg:grid-cols-12 gap-[30px]"
+      >
+        <!-- card start  -->
+    {{ features}}
+        <div
+          data-aos="fade-up"
+          class="col-span-4 border shadow-primary border-[#F5F5F5] rounded-[20px] overflow-hidden relative after:block after:w-0 after:h-0 hover:after:w-full hover:after:h-full after:bg-sb-orange after:absolute after:top-0 after:left-0 after:transition-all after:duration-500 before:block before:w-0 before:h-0 hover:before:w-full hover:before:h-full before:bg-sb-orange before:absolute before:bottom-0 before:right-0 before:transition-all before:duration-500"
+        >
+          <div class="relative z-10 p-10 rounded-[20px] bg-white m-[1px]">
+            <img
+              src="/images/home-1/features-card-bg.svg"
+              alt=""
+              class="absolute right-0 top-[30px] z-20"
+            />
+            <img
+              src="{{ icon:url }}"
+              alt=""
+              class="mb-[30px] w-16 aspect-square"
+            />
+            <h1 class="text-2xl font-bold text-heading pb-5">
+                {{ header }}
+            </h1>
+            <p class="text-lg text-paragraph mb-7">
+              {{ teaser }}
+            </p>
+            <a
+              href="{{ link }}"
+              class="flex h-fit items-center gap-2.5 text-base font-bold text-sb-orange relative before:block before:w-full before:h-full before:border-b before:border-sb-orange before:absolute w-fit before:ease-out before:origin-right hover:before:origin-left before:transition-transform before:duration-300 before:scale-x-0 hover:before:scale-x-100 group"
+            >
+              {{ link_text }}
+              <svg
+                class="group-hover:scale-x-125 origin-left transition-transform duration-300"
+                width="15"
+                height="13"
+                viewBox="0 0 15 13"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M13.6875 7.71875L8.6875 12.7188C8.5 12.9062 8.25 13 8 13C7.71875 13 7.46875 12.9062 7.28125 12.7188C6.875 12.3438 6.875 11.6875 7.28125 11.3125L10.5625 8H1C0.4375 8 0 7.5625 0 7C0 6.46875 0.4375 6 1 6H10.5625L7.28125 2.71875C6.875 2.34375 6.875 1.6875 7.28125 1.3125C7.65625 0.90625 8.3125 0.90625 8.6875 1.3125L13.6875 6.3125C14.0938 6.6875 14.0938 7.34375 13.6875 7.71875Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+    {{ /features}}
+        <!-- card end  -->
+      </div>
+
+    </section>

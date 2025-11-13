@@ -41,6 +41,50 @@ tabs:
                     display: Image
                     max_files: 1
                     min_files: 1
+          -
+            handle: features
+            field:
+              max_sets: 3
+              type: replicator
+              display: Features
+              sets:
+                new_set_group:
+                  display: 'New Set Group'
+                  sets:
+                    new_set:
+                      display: 'New Set'
+                      fields:
+                        -
+                          handle: header
+                          field:
+                            type: text
+                            display: Header
+                        -
+                          handle: icon
+                          field:
+                            max_files: 1
+                            min_files: 1
+                            container: assets
+                            type: assets
+                            display: Icon
+                        -
+                          handle: teaser
+                          field:
+                            type: textarea
+                            display: Teaser
+                            character_limit: 120
+                        -
+                          handle: link
+                          field:
+                            collections:
+                              - pages
+                            type: link
+                            display: Link
+                        -
+                          handle: link_text
+                          field:
+                            type: text
+                            display: Link_text
   sidebar:
     display: Sidebar
     sections:
